@@ -50,6 +50,23 @@ yarn install
 
 3. Set up the database:
 
+  > If you want to create new dev db using docker:
+  > add these envs to `.env` file (values could be different)
+  > ```
+  > POSTGRES_DB=mira_elpaso
+  > POSTGRES_USER=pguser
+  > POSTGRES_PASSWORD=pgpassword
+  > ```
+  > then run:
+  > ```
+  > docker-compose up -d
+  > ```
+  > You DATABASE_URL will be:
+  > ```
+  > DATABASE_URL="postgresql://pguser:pgpassword@localhost:5432/mira_elpaso"
+  > ```
+  > set it into .env also
+
 ```bash
 npx prisma migrate dev
 ```
